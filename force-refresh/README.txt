@@ -1,10 +1,10 @@
 === Force Refresh ===
-Stable tag: 3.2.3
+Stable tag: 4.0.0
 Contributors: jordanleven
 Tags: refresh, reload, live reload, page refresh, scheduled
 Requires PHP: 7.4
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 License: GPLv2 or later
 Force Refresh lets you request page refreshes for visitors viewing your site, whether you want to refresh the whole site or a single page.
 
@@ -25,18 +25,41 @@ Force Refresh gives you a fast, reliable way to request or schedule browser refr
 - Share feature requests on [GitHub](https://github.com/jordanleven/force-refresh/issues). Force Refresh is open source, and pull requests are welcome.
 
 == Installation ==
-Upload Force Refresh to your site and activate it. When you're ready to request a refresh, go to "Tools", select "Force Refresh", and click "Refresh Site."
+Upload Force Refresh to your site and activate it. When you're ready to request a refresh, go to "Tools", select "Force Refresh", and click "Force Refresh Site".
 
 == Screenshots ==
-1. Under Tools, you'll find all settings for Force Refresh.
-2. Use Schedule Force Refresh to pick a specific date and time for the refresh: no need to be at your desk when it goes out.
-3. You can enable Force Refresh in the WordPress admin bar for quick access from anywhere in the dashboard.
-4. Choose from popular refresh intervals or set a custom one. You'll receive confirmation that browsers were requested to refresh.
-5. To refresh a single page or post, locate the "Force Refresh" section under any page.
-6. Want to see the latest features? Clicking "View Release Notes" will display the most recent features and fixes for Force Refresh.
-7. If you're having trouble, clicking on "Troubleshooting" will allow you to view the current settings for Force Refresh and allow you to enter Debugging Mode: an enhanced browser console logging mode that can be used to diagnose issues.
+1. Under Tools, open Force Refresh to refresh your site right away and see what's scheduled.
+2. Use "Schedule" to pick a date and time for a refresh: no need to be at your desk when it goes out.
+3. Add Force Refresh to the WordPress admin bar to refresh your site from anywhere in the dashboard.
+4. On the Settings tab, choose how often visitors' browsers check for a refresh. Pick a popular interval or set a custom one.
+5. To refresh a single page or post, find the "Force Refresh" section in its editor.
+6. Want to see what changed? Open "Release Notes" from the Settings tab to browse every version of Force Refresh.
+7. If you're having trouble, open "Troubleshooting" from the Settings tab to check your site's details and turn on Debug Mode, which logs extra information to the browser console.
 
 == Changelog ==
+#### 4.0.0
+_Released on December 26, 2026_
+
+##### **New Features**
+* The Force Refresh admin page has been redesigned. Refresh and Settings now have their own tabs, scheduling uses a new date and time picker, and release notes are easier to browse. <!-- icon: palette -->
+* What's New is now available any time from Settings. Open it to revisit the highlights of your current version. <!-- icon: gift -->
+
+##### **Changes**
+* Add support for WordPress 7.2.
+
+##### **Fixes**
+* Fix an issue where a page stopped checking for refreshes until it was reloaded if the server answered a check with a JSON error, such as 429 (too many requests) or 503 (service unavailable). A page that missed a check while its tab was asleep, offline or in the back/forward cache now also checks as soon as it resumes, without checking more often than the refresh interval.
+* Fix an issue where code snippets on other WordPress admin pages could lose their spacing.
+* Fix an issue where a site behind a CDN could not switch its update method away from Static file.
+* Fix an issue where posts and pages on sites with plain permalinks did not check for refreshes when the update method was WordPress API.
+* Fix an issue where keyboard focus was lost after deleting a scheduled refresh.
+* Fix an issue where a refresh the site rejected was reported as sent.
+* Fix an issue where the settings saved message came back each time the page was reloaded.
+* Fix an issue where screen readers did not say which version a release notes section was for.
+* Fix an issue where the last refresh time disappeared when the page was reloaded. It now also covers scheduled refreshes and refreshes by other admins.
+* Fix an issue where Troubleshooting was blank when WordPress.org could not be reached.
+* Fix an issue where the Force Refresh page could take several seconds to open when WordPress.org was slow or could not be reached.
+
 #### 3.2.3
 _Released on December 13, 2026_
 

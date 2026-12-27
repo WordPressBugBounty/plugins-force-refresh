@@ -4,14 +4,56 @@
  * Copyright 2026 Fonticons, Inc.
  */
 
+/*!
+ * vuex v4.1.0
+ * (c) 2022 Evan You
+ * @license MIT
+ */
+
+/*!
+* core-base v11.6.0
+* (c) 2026 kazuya kawaguchi
+* Released under the MIT License.
+*/
+
+/*!
+* message-compiler v11.6.0
+* (c) 2026 kazuya kawaguchi
+* Released under the MIT License.
+*/
+
+/*!
+* shared v11.6.0
+* (c) 2026 kazuya kawaguchi
+* Released under the MIT License.
+*/
+
+/*!
+* vue-i18n v11.6.0
+* (c) 2026 kazuya kawaguchi
+* Released under the MIT License.
+*/
+
 /**
-* @vue/runtime-dom v3.5.44
+* @vue/reactivity v3.5.48
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
 
 /**
-* @vue/shared v3.5.44
+* @vue/runtime-core v3.5.48
+* (c) 2018-present Yuxi (Evan) You and Vue contributors
+* @license MIT
+**/
+
+/**
+* @vue/runtime-dom v3.5.48
+* (c) 2018-present Yuxi (Evan) You and Vue contributors
+* @license MIT
+**/
+
+/**
+* @vue/shared v3.5.48
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
